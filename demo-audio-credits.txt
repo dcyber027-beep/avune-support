@@ -1,3 +1,5 @@
+This applies to the voice demo in Avune 2.0.4 and earlier.
+
 Demo Voice uses the goforward.raw speech recording from PocketSphinx.
 https://github.com/cmusphinx/pocketsphinx/blob/main/test/data/goforward.raw
 Avune added low-frequency rumble and output the recording as a PCM WAV.
